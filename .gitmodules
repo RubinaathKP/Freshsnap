@@ -1,0 +1,3 @@
+[submodule "freshsnapp/ai-model"]
+	path = freshsnapp/ai-model
+	url = https://github.com/Sanjaykj23/Freshness_Detection.git
